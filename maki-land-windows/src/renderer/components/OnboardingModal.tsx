@@ -84,7 +84,7 @@ export const OnboardingModal: React.FC<{ state: SharedAppState }> = ({ state }) 
                 Selamat Datang di maki-land Windows! 👋
               </div>
               <div style={{ fontSize: 9.5, color: 'rgba(255,255,255,0.8)', lineHeight: 1.5, marginBottom: 6 }}>
-                Dynamic Island interaktif & maskot capybara hidup di layar komputermu. Gratis & open-source.
+                Maki Notch interaktif & maskot capybara hidup di layar komputermu. Gratis & open-source.
               </div>
               <div style={{ display: 'flex', flexDirection: 'column', gap: 4, fontSize: 9.2, color: 'rgba(255,255,255,0.88)' }}>
                 <div>✨ <b>Notch Atas Layar</b>: Hover atau klik notch di tengah atas monitor untuk membuka menu cepat.</div>
@@ -234,7 +234,7 @@ export const OnboardingModal: React.FC<{ state: SharedAppState }> = ({ state }) 
                 Tips praktis untuk hari-harimu bersama Maki:
               </div>
               <div style={{ display: 'flex', flexDirection: 'column', gap: 3.5, fontSize: 9.2, color: 'rgba(255,255,255,0.88)' }}>
-                <div>📌 <b>Pin Notch</b>: Tekan ikon pin agar Dynamic Island selalu terbuka di layar.</div>
+                <div>📌 <b>Pin Notch</b>: Tekan ikon pin agar Maki Notch selalu terbuka di layar.</div>
                 <div>📸 <b>Screenshot Cepat</b>: Ambil screenshot dengan Win+Shift+S lalu paste ke chat Maki.</div>
                 <div>📁 <b>Drag File</b>: Tarik file gambar/PDF ke notch untuk kompres atau konversi otomatis.</div>
                 <div>❓ <b>Buka Panduan Lagi</b>: Klik kanan tubuh Maki di desktop kapan saja.</div>

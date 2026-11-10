@@ -2,7 +2,7 @@
 title Membangun maki-land untuk Windows 10 / 11
 echo ========================================================
 echo   Membangun maki-land untuk Windows 10 / 11
-echo   (Dynamic Island & Desktop Capybara Companion)
+echo   (Maki Notch & Desktop Capybara Companion)
 echo ========================================================
 echo.
 

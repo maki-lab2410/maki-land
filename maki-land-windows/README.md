@@ -1,10 +1,10 @@
 # 🐾 maki-land untuk Windows 10 & Windows 11
 
 Versi resmi **maki-land** untuk **Windows 10** dan **Windows 11** dengan kesetaraan fitur penuh 100% terhadap versi macOS:
-- 🏝️ **Interactive Dynamic Island ("Notch") di Tengah Atas Layar**:
+- 🏝️ **Interactive Maki Notch di Tengah Atas Layar**:
   - Tampilan ringkas (Baterai %, Jam digital, Indikator/Waveform Media, Tray file count, status Mic mute, dan mini maskot Maki).
   - Animasi pelebaran halus saat disentuh kursor (hover) atau diklik.
-  - Auto-minimize saat mengklik area di luar Island (atau tekan tombol `Esc`), kecuali jika di-pin 📌.
+  - Auto-minimize saat mengklik area di luar Notch (atau tekan tombol `Esc`), kecuali jika di-pin 📌.
   - Per-pixel transparency dan transparansi klik-tembus (*click-through*) di luar lengkungan Notch aktif, sehingga jendela atau tombol Windows lain di baliknya tetap dapat diklik secara normal.
   - Mengambang selalu di atas (*Always-on-top*), tersembunyi dari taskbar (`skipTaskbar`), dilengkapi ikon System Tray Windows dengan menu lengkap berbahasa Indonesia.
 - 🐾 **Maskot Capybara Mengambang di Desktop (Coucou / Shimeji Style)**:
@@ -28,7 +28,7 @@ Versi resmi **maki-land** untuk **Windows 10** dan **Windows 11** dengan kesetar
 
 ---
 
-## 🗂️ 8 Tab Widget di Dynamic Island
+## 🗂️ 8 Tab Widget di Maki Notch
 
 1. **✨ maki-land**:
    - Pemutar musik & media Windows (Sinkronisasi Windows SMTC / tombol media play, pause, next, prev, dan waveform audio bergerak).
@@ -91,7 +91,7 @@ Versi resmi **maki-land** untuk **Windows 10** dan **Windows 11** dengan kesetar
 
 ## ⌨️ Pintasan Keyboard (Shortcuts)
 
-- `Esc` : Menutup mode detail Island (auto-minimize ke Notch kecil).
+- `Esc` : Menutup mode detail Maki Notch (auto-minimize ke Notch kecil).
 - `Alt + 1..9` : Centang cepat tugas To-Do (pada tab Notes) / salin cepat riwayat (pada tab Clipboard).
 - `Ctrl + Enter` : Kirim baris catatan yang sedang aktif di Scratchpad ke daftar To-Do.
 - `Win + Shift + S` : Snipping tool Windows bawaan untuk screenshot, lalu klik tombol **Screenshot** atau tombol kamera di Maki untuk langsung memasukkannya ke Tray!

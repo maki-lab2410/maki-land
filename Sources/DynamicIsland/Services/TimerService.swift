@@ -106,7 +106,7 @@ public class TimerService: ObservableObject {
         isTimeUpAlert = true
         playAlarmSound()
         
-        // Auto-expand Dynamic Island & switch to Timer tab so user notices immediately!
+        // Auto-expand Maki Notch & switch to Timer tab so user notices immediately!
         DispatchQueue.main.async {
             IslandState.shared.selectedTab = .timer
             IslandState.shared.setExpanded(true)

@@ -150,7 +150,7 @@ public struct OnboardingView: View {
                     .font(.system(size: 14, weight: .heavy, design: .rounded))
                     .foregroundColor(.white)
 
-                Text("Aplikasi Dynamic Island interaktif & maskot capybara hidup di layarmu. Gratis dan open-source.")
+                Text("Aplikasi Maki Notch interaktif & maskot capybara hidup di layarmu. Gratis dan open-source.")
                     .font(.system(size: 10, design: .rounded))
                     .foregroundColor(.white.opacity(0.80))
                     .lineSpacing(2)

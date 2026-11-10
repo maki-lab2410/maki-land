@@ -4,7 +4,7 @@ set -e
 DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$DIR"
 
-echo "==> Building DynamicIsland in Release mode..."
+echo "==> Building Maki Notch in Release mode..."
 export DEVELOPER_DIR=/Applications/Xcode-beta.app/Contents/Developer
 export DARWIN_USER_CACHE_DIR=/tmp/cache
 export CLANG_MODULE_CACHE_PATH=/tmp/cache

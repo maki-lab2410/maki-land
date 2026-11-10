@@ -77,7 +77,7 @@ public class AppDelegate: NSObject, NSApplicationDelegate {
         let menu = NSMenu()
 
         let toggleItem = NSMenuItem(
-            title: "Tampilkan/Sembunyikan Island",
+            title: "Tampilkan/Sembunyikan Maki Notch",
             action: #selector(toggleVisibility),
             keyEquivalent: "i"
         )

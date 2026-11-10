@@ -46,7 +46,7 @@ class ErrorBoundary extends React.Component<
               gap: 6,
             }}
           >
-            <span>🐾 Maki Island</span>
+            <span>🐾 Maki Notch</span>
             <span style={{ fontSize: 8.5, opacity: 0.7 }}>({this.state.error.slice(0, 35)})</span>
           </div>
         </div>

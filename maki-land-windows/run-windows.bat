@@ -2,7 +2,7 @@
 title Menjalankan maki-land (Windows 10 / 11)
 echo ========================================================
 echo   Menjalankan maki-land (Windows 10 / 11)
-echo   Dynamic Island & Floating Desktop Capybara Companion
+echo   Maki Notch & Floating Desktop Capybara Companion
 echo ========================================================
 echo.
 

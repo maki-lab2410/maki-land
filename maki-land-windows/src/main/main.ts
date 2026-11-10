@@ -1171,7 +1171,7 @@ fso.DeleteFile WScript.ScriptFullName, True
   private updateClickThroughAndGaze() {
     const cursor = screen.getCursorScreenPoint();
 
-    // 1. Dynamic Island window click-through
+    // 1. Maki Notch window click-through
     if (this.islandWin && !this.islandWin.isDestroyed() && this.isIslandVisible) {
       if (this.isNativeFileDragging) {
         if (this.islandIgnoreMouse !== true) {
@@ -2183,7 +2183,7 @@ fso.DeleteFile WScript.ScriptFullName, True
     const trayIconPath = this.getAssetPath(process.platform === 'win32' ? 'icon.ico' : 'tray.png');
     const icon = nativeImage.createFromPath(trayIconPath);
     this.tray = new Tray(icon.isEmpty() ? nativeImage.createEmpty() : icon.resize({ width: 18, height: 18 }));
-    this.tray.setToolTip('maki-land — Dynamic Island & Maki Companion');
+    this.tray.setToolTip('maki-land — Maki Notch & Desktop Companion');
     this.tray.on('click', () => {
       if (!this.isIslandVisible) {
         this.isIslandVisible = true;
@@ -2198,7 +2198,7 @@ fso.DeleteFile WScript.ScriptFullName, True
     if (!this.tray) return;
     const menu = Menu.buildFromTemplate([
       {
-        label: 'Tampilkan / Sembunyikan Island',
+        label: 'Tampilkan / Sembunyikan Maki Notch',
         click: () => {
           this.isIslandVisible = !this.isIslandVisible;
           if (this.isIslandVisible) this.islandWin?.show();

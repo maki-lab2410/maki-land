@@ -76,7 +76,7 @@ function useAnimatedNotch(
     }
 
     const startTime = performance.now();
-    const duration = 260; // Snappy Apple Dynamic Island top-to-bottom bloom
+    const duration = 260; // Snappy Maki Notch top-to-bottom bloom
 
     const tick = (now: number) => {
       const elapsed = now - startTime;

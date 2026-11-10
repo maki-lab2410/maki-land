@@ -5,9 +5,9 @@
 [![Platform Windows](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20(64--bit)-blue.svg?logo=windows)](https://github.com/maki-lab2410/maki-land/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-> **Interactive Dynamic Island & Floating Desktop Capybara Companion for macOS and Windows 10/11**
+> **Interactive Maki Notch & Floating Desktop Capybara Companion for macOS and Windows 10/11**
 
-**maki-land** menghadirkan pengalaman Dynamic Island interaktif di bagian tengah atas layar laptop/PC Anda, ditemani oleh maskot Capybara hidup (**"Maki"**) yang ramah, menggemaskan, dan produktif. Anda dapat berinteraksi dengan Maki di notch atau menyeretnya (*drag down*) langsung ke Desktop untuk menemanimu belajar atau bekerja, merawat kebutuhannya, mengelola berkas & tangkapan layar, membersihkan file sampah (*cache*), mengelola catatan & to-do harian, serta berdiskusi langsung dengan AI cerdas (**Google Gemini & Groq**).
+**maki-land** menghadirkan pengalaman Maki Notch interaktif di bagian tengah atas layar laptop/PC Anda, ditemani oleh maskot Capybara hidup (**"Maki"**) yang ramah, menggemaskan, dan produktif. Anda dapat berinteraksi dengan Maki di notch atau menyeretnya (*drag down*) langsung ke Desktop untuk menemanimu belajar atau bekerja, merawat kebutuhannya, mengelola berkas & tangkapan layar, membersihkan file sampah (*cache*), mengelola catatan & to-do harian, serta berdiskusi langsung dengan AI cerdas (**Google Gemini & Groq**).
 
 ---
 
