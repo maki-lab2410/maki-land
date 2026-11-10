@@ -120,7 +120,7 @@ public final class UpdateService: NSObject, ObservableObject, URLSessionDownload
                     self.zipDownloadURL = chosenAsset
                     self.downloadURL = chosenAsset ?? htmlURL
                     self.statusMessage = "Versi baru v\(cleanTag) tersedia!"
-                    CapybaraService.shared.showDesktopBubble("Ada pembaruan baru maki-land v\(cleanTag) lho! ✨", duration: 5.0)
+                    CapybaraService.shared.showDesktopBubble("Ada pembaruan baru maki-notch v\(cleanTag) lho! ✨", duration: 5.0)
                 } else {
                     self.isUpdateAvailable = false
                     if manual {

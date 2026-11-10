@@ -1,6 +1,6 @@
-# 🐾 maki-land untuk Windows 10 & Windows 11
+# 🐾 maki-notch untuk Windows 10 & Windows 11
 
-Versi resmi **maki-land** untuk **Windows 10** dan **Windows 11** dengan kesetaraan fitur penuh 100% terhadap versi macOS:
+Versi resmi **maki-notch** untuk **Windows 10** dan **Windows 11** dengan kesetaraan fitur penuh 100% terhadap versi macOS:
 - 🏝️ **Interactive Maki Notch di Tengah Atas Layar**:
   - Tampilan ringkas (Baterai %, Jam digital, Indikator/Waveform Media, Tray file count, status Mic mute, dan mini maskot Maki).
   - Animasi pelebaran halus saat disentuh kursor (hover) atau diklik.
@@ -30,7 +30,7 @@ Versi resmi **maki-land** untuk **Windows 10** dan **Windows 11** dengan kesetar
 
 ## 🗂️ 8 Tab Widget di Maki Notch
 
-1. **✨ maki-land**:
+1. **✨ maki-notch**:
    - Pemutar musik & media Windows (Sinkronisasi Windows SMTC / tombol media play, pause, next, prev, dan waveform audio bergerak).
    - Kalender & agenda harian (dukungan sinkronisasi Google Calendar / Outlook via URL `.ics` dan input agenda manual).
 2. **🐾 Capy**:
@@ -74,7 +74,7 @@ Versi resmi **maki-land** untuk **Windows 10** dan **Windows 11** dengan kesetar
 ### Cara Cepat (Jalankan Langsung):
 1. Buka folder `maki-land-windows`.
 2. Klik dua kali pada file `run-windows.bat`.
-3. Aplikasi akan otomatis menginstall dependensi, melakukan build, dan membuka maki-land di desktop Windows Anda!
+3. Aplikasi akan otomatis menginstall dependensi, melakukan build, dan membuka maki-notch di desktop Windows Anda!
 
 ### Cara Membangun Executable (.exe Installer & Portable):
 1. Klik dua kali pada file `build-windows.bat`, atau buka Command Prompt / PowerShell di folder ini lalu ketik:

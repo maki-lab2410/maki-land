@@ -476,7 +476,7 @@ class MakiMainController {
         if (manual) {
           dialog.showMessageBoxSync({
             type: 'info',
-            title: 'maki-land Update',
+            title: 'maki-notch Update',
             message: 'Belum ada rilis baru yang ditemukan di GitHub (atau repository masih diset Private).',
           });
         }
@@ -525,7 +525,7 @@ class MakiMainController {
             buttons: ['✨ Perbarui Otomatis (1-Klik)', 'Buka di Browser', 'Nanti Saja'],
             defaultId: 0,
             title: 'Update Tersedia! 🎉',
-            message: `Versi baru maki-land (v${latestTag}) sudah tersedia!\n\nVersi kamu saat ini: v${currentVer}\n\nIngin memperbarui secara otomatis sekarang?`,
+            message: `Versi baru maki-notch (v${latestTag}) sudah tersedia!\n\nVersi kamu saat ini: v${currentVer}\n\nIngin memperbarui secara otomatis sekarang?`,
           });
           if (choice === 0) {
             void this.downloadAndApplyWindowsUpdate(installerDownloadUrl || releaseUrl);
@@ -536,20 +536,20 @@ class MakiMainController {
           if (this.isOnDesktop) {
             this.showDesktopBubble(`🎉 Ada versi baru v${latestTag}! Cek di notch atau tray buat update ya~ 🐾`, 6000);
           }
-          this.studio.showBanner(`Versi baru maki-land v${latestTag} sudah rilis! Klik tombol Update untuk perbarui otomatis.`, false);
+          this.studio.showBanner(`Versi baru maki-notch v${latestTag} sudah rilis! Klik tombol Update untuk perbarui otomatis.`, false);
         }
       } else if (manual) {
         dialog.showMessageBoxSync({
           type: 'info',
-          title: 'maki-land Update',
-          message: `Kamu sudah menggunakan versi terbaru maki-land (v${currentVer})! 🐾`,
+          title: 'maki-notch Update',
+          message: `Kamu sudah menggunakan versi terbaru maki-notch (v${currentVer})! 🐾`,
         });
       }
     } catch {
       if (manual) {
         dialog.showMessageBoxSync({
           type: 'warning',
-          title: 'maki-land Update',
+          title: 'maki-notch Update',
           message: 'Gagal mengecek pembaruan. Pastikan komputer terhubung ke internet.',
         });
       }
@@ -1885,7 +1885,7 @@ fso.DeleteFile WScript.ScriptFullName, True
       const res = await fetch(normalized, {
         headers: {
           'User-Agent':
-            'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36 maki-land/1.0.0',
+            'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36 maki-notch/1.0.0',
           Accept: 'text/calendar, text/plain, */*',
           'Cache-Control': 'no-cache',
         },
@@ -2183,7 +2183,7 @@ fso.DeleteFile WScript.ScriptFullName, True
     const trayIconPath = this.getAssetPath(process.platform === 'win32' ? 'icon.ico' : 'tray.png');
     const icon = nativeImage.createFromPath(trayIconPath);
     this.tray = new Tray(icon.isEmpty() ? nativeImage.createEmpty() : icon.resize({ width: 18, height: 18 }));
-    this.tray.setToolTip('maki-land — Maki Notch & Desktop Companion');
+    this.tray.setToolTip('maki-notch — Maki Notch & Desktop Companion');
     this.tray.on('click', () => {
       if (!this.isIslandVisible) {
         this.isIslandVisible = true;
@@ -2345,7 +2345,7 @@ fso.DeleteFile WScript.ScriptFullName, True
       },
       { type: 'separator' },
       {
-        label: 'Keluar maki-land',
+        label: 'Keluar maki-notch',
         click: () => app.quit(),
       },
     ]);

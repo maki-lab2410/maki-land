@@ -716,7 +716,7 @@ public struct MakiDesktopChatCard: View {
                                                 }
                                             }
                                             desktopQuickChip("✨ Fitur") {
-                                                gemini.sendMessage("Kamu itu apa? Jelaskan maki-land ini aplikasi apa dan apa saja fitur-fiturnya.")
+                                                gemini.sendMessage("Kamu itu apa? Jelaskan maki-notch ini aplikasi apa dan apa saja fitur-fiturnya.")
                                             }
                                             desktopQuickChip("📋 Clipboard") {
                                                 let clip = NSPasteboard.general.string(forType: .string)?.trimmingCharacters(in: .whitespacesAndNewlines) ?? ""

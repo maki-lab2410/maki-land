@@ -77,11 +77,11 @@ export const OnboardingModal: React.FC<{ state: SharedAppState }> = ({ state }) 
               >
                 🏝️
               </div>
-              <div style={{ fontSize: 11, fontWeight: 800, color: '#f97316' }}>maki-land</div>
+              <div style={{ fontSize: 11, fontWeight: 800, color: '#f97316' }}>maki-notch</div>
             </div>
             <div style={{ flex: 1 }}>
               <div style={{ fontSize: 13.5, fontWeight: 800, marginBottom: 4 }}>
-                Selamat Datang di maki-land Windows! 👋
+                Selamat Datang di maki-notch Windows! 👋
               </div>
               <div style={{ fontSize: 9.5, color: 'rgba(255,255,255,0.8)', lineHeight: 1.5, marginBottom: 6 }}>
                 Maki Notch interaktif & maskot capybara hidup di layar komputermu. Gratis & open-source.
@@ -228,7 +228,7 @@ export const OnboardingModal: React.FC<{ state: SharedAppState }> = ({ state }) 
             </div>
             <div style={{ flex: 1 }}>
               <div style={{ fontSize: 13.5, fontWeight: 800, marginBottom: 4 }}>
-                Kamu Siap Menggunakan maki-land! 🚀
+                Kamu Siap Menggunakan maki-notch! 🚀
               </div>
               <div style={{ fontSize: 9.5, color: 'rgba(255,255,255,0.8)', lineHeight: 1.5, marginBottom: 6 }}>
                 Tips praktis untuk hari-harimu bersama Maki:

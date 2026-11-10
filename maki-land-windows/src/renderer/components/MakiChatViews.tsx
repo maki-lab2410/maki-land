@@ -527,7 +527,7 @@ export const MakiChatBody: React.FC<{
                     }}
                     onClick={() =>
                       void dispatchMaki('sendGeminiMessage', {
-                        text: 'Kamu itu apa? Jelaskan maki-land ini aplikasi apa dan apa saja fitur-fiturnya.',
+                        text: 'Kamu itu apa? Jelaskan maki-notch ini aplikasi apa dan apa saja fitur-fiturnya.',
                       })
                     }
                   >

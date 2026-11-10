@@ -9,7 +9,7 @@ export type IslandTab =
   | 'Timer';
 
 export const ALL_ISLAND_TABS: { id: IslandTab; label: string; icon: string }[] = [
-  { id: 'maki-land', label: 'maki-land', icon: '✨' },
+  { id: 'maki-land', label: 'maki-notch', icon: '✨' },
   { id: 'Capy', label: 'Capy', icon: '🐾' },
   { id: 'Notes', label: 'Notes', icon: '📝' },
   { id: 'Launch', label: 'Launch', icon: '📱' },

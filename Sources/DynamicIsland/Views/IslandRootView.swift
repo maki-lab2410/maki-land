@@ -2,7 +2,7 @@ import SwiftUI
 import UniformTypeIdentifiers
 
 public enum IslandTab: String, CaseIterable, Identifiable {
-    case makiLand  = "maki-land"
+    case makiLand  = "maki-notch"
     case capy      = "Capy"
     case notes     = "Notes"
     case launcher  = "Launch"

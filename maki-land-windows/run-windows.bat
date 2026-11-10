@@ -1,7 +1,7 @@
 @echo off
-title Menjalankan maki-land (Windows 10 / 11)
+title Menjalankan maki-notch (Windows 10 / 11)
 echo ========================================================
-echo   Menjalankan maki-land (Windows 10 / 11)
+echo   Menjalankan maki-notch (Windows 10 / 11)
 echo   Maki Notch & Floating Desktop Capybara Companion
 echo ========================================================
 echo.
@@ -24,5 +24,5 @@ if not exist dist (
     call npm run build
 )
 
-echo Membuka maki-land...
+echo Membuka maki-notch...
 npx electron .

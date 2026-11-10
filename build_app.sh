@@ -55,7 +55,7 @@ cat <<EOF > "$CONTENTS_DIR/Info.plist"
     <key>CFBundleName</key>
     <string>$APP_NAME</string>
     <key>CFBundleDisplayName</key>
-    <string>maki-land</string>
+    <string>maki-notch</string>
     <key>CFBundlePackageType</key>
     <string>APPL</string>
     <key>CFBundleShortVersionString</key>
@@ -69,15 +69,15 @@ cat <<EOF > "$CONTENTS_DIR/Info.plist"
     <key>NSHighResolutionCapable</key>
     <true/>
     <key>NSCameraUsageDescription</key>
-    <string>maki-land memerlukan izin kamera untuk fitur Cermin Webcam di Notch.</string>
+    <string>maki-notch memerlukan izin kamera untuk fitur Cermin Webcam di Notch.</string>
     <key>NSMicrophoneUsageDescription</key>
-    <string>maki-land memerlukan izin mikrofon untuk fitur perekam memo suara dan pengontrol mic.</string>
+    <string>maki-notch memerlukan izin mikrofon untuk fitur perekam memo suara dan pengontrol mic.</string>
     <key>NSAppleEventsUsageDescription</key>
-    <string>maki-land memerlukan akses untuk membaca informasi lagu dan mengontrol pemutaran musik.</string>
+    <string>maki-notch memerlukan akses untuk membaca informasi lagu dan mengontrol pemutaran musik.</string>
     <key>NSCalendarsFullAccessUsageDescription</key>
-    <string>maki-land memerlukan akses kalender untuk menampilkan jadwal harian dari akun iOS/iCloud dan Google Calendar Anda.</string>
+    <string>maki-notch memerlukan akses kalender untuk menampilkan jadwal harian dari akun iOS/iCloud dan Google Calendar Anda.</string>
     <key>NSCalendarsUsageDescription</key>
-    <string>maki-land memerlukan akses kalender untuk menampilkan jadwal harian Anda.</string>
+    <string>maki-notch memerlukan akses kalender untuk menampilkan jadwal harian Anda.</string>
 </dict>
 </plist>
 EOF

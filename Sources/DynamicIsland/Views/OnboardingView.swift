@@ -138,7 +138,7 @@ public struct OnboardingView: View {
                     Text("🏝️")
                         .font(.system(size: 32))
                 }
-                Text("maki-land")
+                Text("maki-notch")
                     .font(.system(size: 12, weight: .bold, design: .rounded))
                     .foregroundColor(.orange)
             }
@@ -146,7 +146,7 @@ public struct OnboardingView: View {
 
             // Right Narrative
             VStack(alignment: .leading, spacing: 6) {
-                Text("Selamat Datang di maki-land! 👋")
+                Text("Selamat Datang di maki-notch! 👋")
                     .font(.system(size: 14, weight: .heavy, design: .rounded))
                     .foregroundColor(.white)
 
@@ -315,7 +315,7 @@ public struct OnboardingView: View {
             .frame(width: 95)
 
             VStack(alignment: .leading, spacing: 5) {
-                Text("Kamu Siap Menggunakan maki-land! 🚀")
+                Text("Kamu Siap Menggunakan maki-notch! 🚀")
                     .font(.system(size: 13.5, weight: .heavy, design: .rounded))
                     .foregroundColor(.white)
 

@@ -1,4 +1,4 @@
-# ✨ maki-land
+# ✨ maki-notch
 
 [![Release](https://img.shields.io/badge/release-v1.0.15-orange.svg)](https://github.com/maki-lab2410/maki-land/releases/latest)
 [![Platform macOS](https://img.shields.io/badge/platform-macOS%2013%2B-black.svg?logo=apple)](https://github.com/maki-lab2410/maki-land/releases)
@@ -7,7 +7,7 @@
 
 > **Interactive Maki Notch & Floating Desktop Capybara Companion for macOS and Windows 10/11**
 
-**maki-land** menghadirkan pengalaman Maki Notch interaktif di bagian tengah atas layar laptop/PC Anda, ditemani oleh maskot Capybara hidup (**"Maki"**) yang ramah, menggemaskan, dan produktif. Anda dapat berinteraksi dengan Maki di notch atau menyeretnya (*drag down*) langsung ke Desktop untuk menemanimu belajar atau bekerja, merawat kebutuhannya, mengelola berkas & tangkapan layar, membersihkan file sampah (*cache*), mengelola catatan & to-do harian, serta berdiskusi langsung dengan AI cerdas (**Google Gemini & Groq**).
+**maki-notch** menghadirkan pengalaman Maki Notch interaktif di bagian tengah atas layar laptop/PC Anda, ditemani oleh maskot Capybara hidup (**"Maki"**) yang ramah, menggemaskan, dan produktif. Anda dapat berinteraksi dengan Maki di notch atau menyeretnya (*drag down*) langsung ke Desktop untuk menemanimu belajar atau bekerja, merawat kebutuhannya, mengelola berkas & tangkapan layar, membersihkan file sampah (*cache*), mengelola catatan & to-do harian, serta berdiskusi langsung dengan AI cerdas (**Google Gemini & Groq**).
 
 ---
 
@@ -58,7 +58,7 @@ Tersedia dua pilihan paket aplikasi:
 1. Unduh file **`maki-land.Setup.1.0.15.exe`** dari [**GitHub Releases**](https://github.com/maki-lab2410/maki-land/releases/latest).
 2. Klik dua kali file installer tersebut.
 3. Ikuti langkah wizard instalasi (installer akan otomatis memasang semua komponen, DLL sistem, serta membuat pintasan resmi di Desktop dan Start Menu).
-4. Aplikasi maki-land akan otomatis berjalan di layar atas Anda.
+4. Aplikasi maki-notch akan otomatis berjalan di layar atas Anda.
 
 #### Pilihan B: Versi Portable (Tanpa Perlu Install)
 1. Unduh file **`maki-land-Windows-Portable.exe`** dari [**GitHub Releases**](https://github.com/maki-lab2410/maki-land/releases/latest).
@@ -97,13 +97,13 @@ npm run dist:win
 
 ## 🤖 Panduan Setup API AI Gratis (Google Gemini & Groq)
 
-Aplikasi maki-land dilengkapi asisten cerdas **"Tanya Maki"** yang dapat diajak ngobrol, berdiskusi, merangkum gambar/screenshot, dan membantu tugas Anda.
+Aplikasi maki-notch dilengkapi asisten cerdas **"Tanya Maki"** yang dapat diajak ngobrol, berdiskusi, merangkum gambar/screenshot, dan membantu tugas Anda.
 
 ### Cara Mendapatkan API Key Google Gemini (100% Gratis):
 1. Buka peramban (browser) dan kunjungi: **[Google AI Studio (aistudio.google.com)](https://aistudio.google.com/)**
 2. Masuk menggunakan akun Google Anda, lalu klik tombol **"Create API Key"** (atau *"Get API key"*).
 3. Salin (*copy*) kunci API yang diberikan (diawali dengan `AIzaSy...`).
-4. Buka aplikasi **maki-land**:
+4. Buka aplikasi **maki-notch**:
    - Di tab **Capy**, klik tombol **💬 Tanya AI**, lalu klik ikon roda gigi **⚙️ (Pengaturan)**.
    - Atau klik tombol bantuan **`❓`** di samping Notch bar.
    - Tempel (*paste*) API Key Anda dan klik **Simpan Kunci API**.
@@ -117,11 +117,11 @@ Aplikasi maki-land dilengkapi asisten cerdas **"Tanya Maki"** yang dapat diajak 
 
 ## 🌟 Fitur-Fitur Utama
 
-Antarmuka maki-land dikelompokkan secara terstruktur ke dalam 4 kategori navigasi yang rapi dan mudah diakses:
+Antarmuka maki-notch dikelompokkan secara terstruktur ke dalam 4 kategori navigasi yang rapi dan mudah diakses:
 
 | Kategori | Tab & Fitur | Kegunaan |
 |---|---|---|
-| **🏠 Beranda & Maskot** | **✨ maki-land** | Kalender harian (sinkronisasi iCloud/Google Calendar via URL ICS), ucapan salam waktu, dan **sinkronisasi pemutar musik/media real-time** (Spotify, YouTube, Chrome, Edge, VLC, Apple Music di macOS & Windows). |
+| **🏠 Beranda & Maskot** | **✨ maki-notch** | Kalender harian (sinkronisasi iCloud/Google Calendar via URL ICS), ucapan salam waktu, dan **sinkronisasi pemutar musik/media real-time** (Spotify, YouTube, Chrome, Edge, VLC, Apple Music di macOS & Windows). |
 | | **🐾 Capy Habitat** | Habitat tempat tinggal Maki. Rawat tingkat *Mood* & *Kenyang*, suapi buah (jeruk, semangka, apel), atraksi sirkus jeruk di kepala, kostum, atau klik **💬 Tanya AI** untuk berdiskusi langsung. |
 | **📁 Berkas & Media** | **📥 Tray & Studio** | Drop zone cerdas & hub file: simpan sementara screenshot & file, seret keluar (*drag-out*) ke folder/Desktop/aplikasi lain, atau salin file langsung (`Ctrl+V` / `⌘V`). Dilengkapi **PDF Studio** (gabung, putar, pecah PDF), mini audio player, dan tombol ringkas tanya AI. |
 | | **🪞 Cermin Kamera (Mirror)** | Fitur cermin webcam cepat langsung di layar: dilengkapi lampu penerang *ring light*, pembalik horizontal (*flip mirror*), dan pengambilan foto/selfie instan yang langsung otomatis tersimpan ke Tray & clipboard. |

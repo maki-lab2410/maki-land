@@ -235,7 +235,7 @@ export class StudioService {
 
   public async pickFilesDialog(parent?: BrowserWindow | null): Promise<DroppedItem[]> {
     const res = await dialog.showOpenDialog(parent || BrowserWindow.getAllWindows()[0], {
-      title: 'Pilih File atau Gambar untuk Tray maki-land',
+      title: 'Pilih File atau Gambar untuk Tray maki-notch',
       properties: ['openFile', 'multiSelections'],
     });
     if (res.canceled || res.filePaths.length === 0) return [];

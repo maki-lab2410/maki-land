@@ -1,7 +1,7 @@
 @echo off
-title Membangun maki-land untuk Windows 10 / 11
+title Membangun maki-notch untuk Windows 10 / 11
 echo ========================================================
-echo   Membangun maki-land untuk Windows 10 / 11
+echo   Membangun maki-notch untuk Windows 10 / 11
 echo   (Maki Notch & Desktop Capybara Companion)
 echo ========================================================
 echo.
@@ -48,8 +48,8 @@ echo.
 echo ========================================================
 echo   SELESAI!
 echo   File aplikasi siap di folder: release/
-echo   - Installer: release/maki-land Setup 1.0.0.exe
-echo   - Portable : release/maki-land-Windows-Portable.exe
+echo   - Installer: release/maki-notch Setup 1.0.0.exe
+echo   - Portable : release/maki-notch-Windows-Portable.exe
 echo ========================================================
 echo.
 pause

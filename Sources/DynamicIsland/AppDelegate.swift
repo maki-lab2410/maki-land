@@ -44,7 +44,7 @@ public class AppDelegate: NSObject, NSApplicationDelegate {
         // App Menu
         let appMenuItem = NSMenuItem()
         let appMenu = NSMenu()
-        appMenu.addItem(withTitle: "Keluar maki-land", action: #selector(quitApp), keyEquivalent: "q")
+        appMenu.addItem(withTitle: "Keluar maki-notch", action: #selector(quitApp), keyEquivalent: "q")
         appMenuItem.submenu = appMenu
         mainMenu.addItem(appMenuItem)
 
@@ -70,7 +70,7 @@ public class AppDelegate: NSObject, NSApplicationDelegate {
         statusItem = NSStatusBar.system.statusItem(withLength: NSStatusItem.variableLength)
 
         if let button = statusItem?.button {
-            button.image = NSImage(systemSymbolName: "capsule", accessibilityDescription: "maki-land")
+            button.image = NSImage(systemSymbolName: "capsule", accessibilityDescription: "maki-notch")
             button.imagePosition = .imageOnly
         }
 
@@ -121,7 +121,7 @@ public class AppDelegate: NSObject, NSApplicationDelegate {
         // Quick Tab Switcher Submenu
         let tabMenu = NSMenu()
         let entries: [(String, IslandTab, String)] = [
-            ("✨ maki-land (Musik & Kalender)", .makiLand, "1"),
+            ("✨ maki-notch (Musik & Kalender)", .makiLand, "1"),
             ("🐾 Capybara (Maki)", .capy, "2"),
             ("📝 Notes & To-Do", .notes, "3"),
             ("🚀 Quick Launch", .launcher, "4"),
@@ -155,7 +155,7 @@ public class AppDelegate: NSObject, NSApplicationDelegate {
         menu.addItem(NSMenuItem.separator())
 
         let quitItem = NSMenuItem(
-            title: "Keluar maki-land",
+            title: "Keluar maki-notch",
             action: #selector(quitApp),
             keyEquivalent: "q"
         )

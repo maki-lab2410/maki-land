@@ -48,7 +48,7 @@ jobs:
               <key>CFBundleName</key>
               <string>makiland</string>
               <key>CFBundleDisplayName</key>
-              <string>maki-land</string>
+              <string>maki-notch</string>
               <key>CFBundlePackageType</key>
               <string>APPL</string>
               <key>CFBundleShortVersionString</key>
@@ -60,9 +60,9 @@ jobs:
               <key>CFBundleIconFile</key>
               <string>AppIcon</string>
               <key>NSCameraUsageDescription</key>
-              <string>maki-land memerlukan izin kamera untuk fitur Cermin Webcam di Notch.</string>
+              <string>maki-notch memerlukan izin kamera untuk fitur Cermin Webcam di Notch.</string>
               <key>NSMicrophoneUsageDescription</key>
-              <string>maki-land memerlukan izin mikrofon untuk fitur perekam memo suara dan pengontrol mic.</string>
+              <string>maki-notch memerlukan izin mikrofon untuk fitur perekam memo suara dan pengontrol mic.</string>
           </dict>
           </plist>
           EOF
