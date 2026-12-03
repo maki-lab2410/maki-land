@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/brand/makilab-banner.png" alt="MakiLab" width="100%">
+</p>
+
 # ✨ maki-notch
 
 [![Release](https://img.shields.io/badge/release-v1.0.15-orange.svg)](https://github.com/maki-lab2410/maki-land/releases/latest)
